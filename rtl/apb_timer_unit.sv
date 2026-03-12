@@ -10,6 +10,10 @@
 
 // Davide Rossi <davide.rossi@unibo.it>
 
+`ifdef IRQ_BIT
+`undef IRQ_BIT
+`endif
+
 `define CFG_REG_LO         6'h0
 `define CFG_REG_HI         6'h4
 `define TIMER_VAL_LO       6'h8
